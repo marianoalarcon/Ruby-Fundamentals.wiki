@@ -20,3 +20,9 @@ end
 report
 
 puts lander_count
+
+SALIDA SERA: 5  y luego 10
+
+"abc".
+
+
