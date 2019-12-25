@@ -11,4 +11,14 @@ una forma de ver el id de un objeto:
 instancia.object_id 
 
 Variables de instancia:
-class MiClase
+class SpaceShip
+  def launch(destination)
+    @destination = destination   # variable de instancia
+    #go towards destination
+  end
+end
+
+ship = SpaceShip.new
+ship.launch("Tierra")
+
+puts ship.inspect   # El metodo de instancia inspect permite inspeccionar el objeto
