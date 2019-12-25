@@ -8,6 +8,13 @@ instancia = NombreDeMiClase.new
 
 Variables vs Objetos: En Ruby todos son objetos, exceptos las variables que son etiquetas  para los objetos.
 una forma de ver el id de un objeto: 
+Ej: a = "abc"
+b = a 
+a.inspect
+b.inspect 
+MOSTRARAN LAS MISMAS DIRECCIONES YA QUE ES UN UNICO OBJETO
+PARA CLONAR 
+a.clone
 instancia.object_id 
 
 Variables de instancia:
@@ -23,3 +30,4 @@ Variables de instancia:
 `ship.launch("Tierra")`
 
 `puts ship.inspect   # El metodo de instancia inspect permite inspeccionar el objeto`
+p ship  #hace lo mismo que inspect  SIRVE PARA INSPECCIONAR UN OBJETO
