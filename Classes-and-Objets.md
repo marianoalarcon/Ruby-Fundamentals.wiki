@@ -1,3 +1,5 @@
+### Algo interesante del cuerpo de las clases en Ruby es que son expresiones como las mayoria de las cosas.Por lo tanto se ejecutan como cualquier otro bloque de codigo.
+
 Names classes start with Capital letter  and user CamelCase : ej 👍 
 class NombreDeMiClase
 end
