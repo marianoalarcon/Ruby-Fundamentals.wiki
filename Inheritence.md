@@ -4,6 +4,8 @@ En algunas ocaciones puede ser útil heredar de la clase en blanco BlanckState -
 
 La palabra reservada SUPER permite que se pueda heredar las funcionabilidades de un metodo de la clase padre.Se debe tener en cuenta los parametros que recibe el metodo y pasarselo desde SUPER 
 
+No existiria la idea de clase Abstracta. 
+
 `class Person`
   `def initialize(name,sourname, age)`
     `@nombre = name`
