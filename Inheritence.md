@@ -1,6 +1,9 @@
-Una Clase puede heredar de una sola Clase, no se permite herencia Multiple.
-Si no se especifica lo contrario, las clases heredan de la Clase OBJECT .
-En algunas ocaciones puede ser útil heredar de la clase en blanco BlanckState -> Basic Object , cuando pudiera haber conflictos de nombres de metodos de la clase Objetos.
+## Una Clase puede heredar de una sola Clase, no se permite herencia Multiple.
+## Si no se especifica lo contrario, las clases heredan de la Clase OBJECT .
+## En algunas ocaciones puede ser útil heredar de la clase en blanco BlanckState -> Basic Object , cuando pudiera haber conflictos de nombres de metodos de la clase Objetos.
+
+### el metodo superclass permite ver de que Clase se hereda, osea ver el padre.
+EJ : puts Tecnico.superclass
 
 La palabra reservada SUPER permite que se pueda heredar las funcionabilidades de un metodo de la clase padre.Se debe tener en cuenta los parametros que recibe el metodo y pasarselo desde SUPER 
 
