@@ -32,7 +32,7 @@ Existen dos formas:
 # ## Ruby define bastantes excetions de clases, pero estas tres son las destacadas:
 
 1. Exception
-
 1. StandarError
 1. RunTimeError
 
+Tener en cuenta que se pueden agregar varios errores de excepcion , pero hay que ir desde las subclases hacia la padre para que no alla conflictos, y tampoco colocar Exception como basica, ya que saltaria por cualquier error de sintaxis.
